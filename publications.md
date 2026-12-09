@@ -15,7 +15,9 @@ ABRAHAM Caleb, **« Le sommeil dans les textes de théologie pratique des Purita
 
 ABRAHAM Caleb, **« The Library of Lausanne Academy in the 16th Century: The Theological Corpus, from the Reformation to Early Orthodoxy »**, *Zwingliana*, 48, ***2021***, pp. 177-213. Open Access: [https://iris.unil.ch/handle/iris/123850](https://iris.unil.ch/handle/iris/123850)
 
+# Editor of Journal Issue
 
+ABRAHAM Caleb, GOY Samuel, BRON Marie, and VALENTI Gaia (Eds.), *Comptabilité(S) : revue d’histoire des comptabilités*, 17, **2026**, titled **« L’histoire de la comptabilité, des comptabilités pour l’histoire. Une typologie de source du Moyen Âge à aujourd’hui»**. 
 
 # Other
 
